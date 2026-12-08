@@ -1,0 +1,8 @@
+{
+  "name": "RP360 Causal Intelligence",
+  "description": "Causal analytics workbench and counterfactual decision-support platform for FDA Class-II medical device recalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
